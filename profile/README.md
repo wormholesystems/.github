@@ -6,12 +6,12 @@ A real-time wormhole mapper for EVE Online, live at [wormhole.systems](https://w
 
 | Repository | What it is | Status |
 |---|---|---|
-| [wormholesystems](https://github.com/wormholesystems/wormholesystems) | The app: Rust (axum, Postgres) and SvelteKit, plus `wsctl` for self-hosting. In beta. | [![CI](https://github.com/wormholesystems/wormholesystems/actions/workflows/ci.yml/badge.svg)](https://github.com/wormholesystems/wormholesystems/actions/workflows/ci.yml) [![last commit](https://img.shields.io/github/last-commit/wormholesystems/wormholesystems)](https://github.com/wormholesystems/wormholesystems/commits) |
-| [wormholesystems-legacy](https://github.com/wormholesystems/wormholesystems-legacy) | The original Laravel, Inertia and Vue app, still running at [legacy.wormhole.systems](https://legacy.wormhole.systems/) | [![last commit](https://img.shields.io/github/last-commit/wormholesystems/wormholesystems-legacy)](https://github.com/wormholesystems/wormholesystems-legacy/commits) |
-| [wormholesystems-containers](https://github.com/wormholesystems/wormholesystems-containers) | Docker stack for self-hosting the legacy app | |
-| [wormholesystems-cli](https://github.com/wormholesystems/wormholesystems-cli) | The legacy `wsctl` that sets that stack up | |
+| [wormholesystems](https://github.com/wormholesystems/wormholesystems) | The app: Rust (axum, Postgres) and SvelteKit, plus `wsctl` for self-hosting. | [![CI](https://github.com/wormholesystems/wormholesystems/actions/workflows/ci.yml/badge.svg)](https://github.com/wormholesystems/wormholesystems/actions/workflows/ci.yml) [![last commit](https://img.shields.io/github/last-commit/wormholesystems/wormholesystems)](https://github.com/wormholesystems/wormholesystems/commits) |
+| [wormholesystems-legacy](https://github.com/wormholesystems/wormholesystems-legacy) | The original Laravel, Inertia and Vue app. Its hosted site shut down in November 2026. | Archived |
+| [wormholesystems-containers](https://github.com/wormholesystems/wormholesystems-containers) | Docker stack for self-hosting the legacy app | Archived |
+| [wormholesystems-cli](https://github.com/wormholesystems/wormholesystems-cli) | The legacy `wsctl` that sets that stack up | Archived |
 
-New work happens in [wormholesystems](https://github.com/wormholesystems/wormholesystems). The legacy repositories are kept running but only get fixes.
+New work happens in [wormholesystems](https://github.com/wormholesystems/wormholesystems). The legacy repositories are archived and kept for reference.
 
 ## Run your own instance
 
