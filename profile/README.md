@@ -11,7 +11,7 @@ A real-time wormhole mapper for EVE Online, for corporations and alliances livin
 
 [Open the app](https://wormhole.systems) ·
 [Documentation](https://wormhole.systems/documentation) ·
-[Desktop app](https://github.com/wormholesystems/wormholesystems/releases?q=Desktop) ·
+[Desktop app](https://github.com/wormholesystems/desktop/releases/latest) ·
 [API](https://wormhole.systems/api/docs) ·
 [Source](https://github.com/wormholesystems/wormholesystems) ·
 [Discord](https://discord.gg/rpfWCzVJS7)
